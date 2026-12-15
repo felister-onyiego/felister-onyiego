@@ -30,7 +30,7 @@ Finance and controlling professional with international experience at **PwC, GSK
 - Certified Public Accountant (CPA-K), ICPAK
 
 ### 🌍 Languages
-English C1 · German B1 (DTZ certificate, working towards B2)
+English C1 · German B1 (DTZ certificate, currently learning B2)
 
 ### 🤝 Connect
 [LinkedIn](https://www.linkedin.com/in/felisteronyiego) · Cologne, Germany
